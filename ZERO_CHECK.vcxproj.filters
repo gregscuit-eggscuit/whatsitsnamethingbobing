@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\yetig\Downloads\Filters_in_C\untitled\build\CMakeFiles\1127145c7f77c33e9da060cce4e3c777\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{4D0AB975-C7BA-3AE6-B4A0-1229A45FA1C7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
